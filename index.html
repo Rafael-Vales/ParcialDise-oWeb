@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Parcial Diseño web</title>
+
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.11.1/themes/smoothness/jquery-ui.css"/>
+    <script src="https://code.jquery.com/jquery-1.12.4.js"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+
+</head>
+<body>
+
+    <h1>Listado de Fotos</h1>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Titulo</th>
+                <th>URL</th>
+                <th colspan="3">ACCIONES</th>
+            </tr>
+        </thead>
+        <tbody>
+
+        </tbody>
+        <tfoot>
+            <tr>
+                <td></td>
+                <td><input type="text" id="title" placeholder="Titulo"></td>
+                <td><input type="text" id="url" placeholder="URL de la foto"></td>
+                <td><input type="number" id="albumId" placeholder="Álbum ID"></td>
+                <td colspan="2"><button onclick="saveObject()">Agregar</button></td>
+            </tr>
+        </tfoot>
+    </table>
+
+<div id="popUp" style="overflow-x: hidden">
+        <table>
+    <tr>
+        <td><label for="id2" ">ID</label></td>
+        <td><input name="id2" readonly /></td>
+    </tr>
+    <tr>
+        <td><label for="title2" >Title</label></td>
+        <td><input name="title2" /></td>
+    </tr>
+    <tr>
+        <td><label for="url2" >URL</label></td>
+        <td><input name="url2" /></td>
+    </tr>
+    <tr>
+        <td colspan="2" style="text-align: center">
+        <button onclick="updateObject()">UPDATE</button>
+        </td>
+    </tr>
+    </table>
+</div>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
